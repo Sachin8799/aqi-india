@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets (never commit real API keys)
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+.vscode/
